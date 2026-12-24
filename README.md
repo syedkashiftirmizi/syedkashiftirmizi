@@ -4,7 +4,7 @@ Islamabad, Pakistan. I study Library and Information Science at Allama Iqbal Ope
 
 Most of my time goes to digital archives, Urdu text, metadata and search.
 
-Current work: National Assembly Debates digital archive prototype, with 444 sittings and 19,560 pages catalogued so far. QalamOCR, where I test Urdu OCR engines against ground truth. Koha setup and training for small libraries. I also did internship work at the National Assembly Library, including Koha setup tasks.
+Current work: National Assembly Debates digital archive prototype, with 444 sittings and 19,560 pages catalogued so far. QalamOCR, where I test Urdu OCR engines against ground truth. Koha setup and training for small libraries. During a 45 working day internship at the National Assembly Library in 2026, I upgraded the Koha server, moved Urdu search from Zebra to Elasticsearch across 36,483 bibliographic records, and redesigned the OPAC.
 
 Website: https://syedkashiftirmizi.github.io/
 ORCID: https://orcid.org/0009-0003-1416-7143
