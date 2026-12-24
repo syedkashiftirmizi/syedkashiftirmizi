@@ -1,14 +1,10 @@
 # Syed Kashif Shah
 
-Islamabad, Pakistan. Library and Information Sciences student at Allama Iqbal Open University.
+Islamabad, Pakistan. I study Library and Information Science at Allama Iqbal Open University.
 
-I work where the catalogue meets the computer: digital archives, Urdu and Nastaliq text, metadata, authority control, and search that can show its evidence.
+Most of my time goes to digital archives, Urdu text, metadata and search.
 
-## Work in progress
-
-- **National Assembly Debates digital archive prototype** — structured catalogue records, authority control, subject thesaurus and searchable transcripts. 444 sittings and 19,560 pages catalogued so far. Prototype, not an official National Assembly product.
-- **QalamOCR** — Urdu Nastaliq OCR research, measured against ground truth with CER/WER.
-- **Koha** — library automation implementation for small libraries.
+Current work: National Assembly Debates digital archive prototype, with 444 sittings and 19,560 pages catalogued so far. QalamOCR, where I test Urdu OCR engines against ground truth. Koha setup and training for small libraries. I also did internship work at the National Assembly Library, including Koha setup tasks.
 
 Website: https://syedkashiftirmizi.github.io/
 ORCID: https://orcid.org/0009-0003-1416-7143
