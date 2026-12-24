@@ -1,14 +1,15 @@
 # Syed Kashif Shah
 
-Library & Information Science | Computational Information Science | AI-Enabled Digital Archives | Urdu/Nastaliq OCR | Metadata & Information Retrieval
+Islamabad, Pakistan. Library and Information Sciences student at Allama Iqbal Open University.
 
-I build searchable, trustworthy and scientifically evaluated information systems connecting traditional library science with modern computational technologies.
+I work where the catalogue meets the computer: digital archives, Urdu and Nastaliq text, metadata, authority control, and search that can show its evidence.
 
-Current work: National Assembly Debates digital archive prototype, QalamOCR Urdu Nastaliq OCR research, and Koha library automation implementation.
+## Work in progress
 
+- **National Assembly Debates digital archive prototype** — structured catalogue records, authority control, subject thesaurus and searchable transcripts. 444 sittings and 19,560 pages catalogued so far. Prototype, not an official National Assembly product.
+- **QalamOCR** — Urdu Nastaliq OCR research, measured against ground truth with CER/WER.
+- **Koha** — library automation implementation for small libraries.
+
+Website: https://syedkashiftirmizi.github.io/
 ORCID: https://orcid.org/0009-0003-1416-7143
 LinkedIn: https://www.linkedin.com/in/syed-kashif-tirmazi/
-
-Research interests: metadata engineering, authority control, information retrieval, digital preservation, multilingual document processing.
-
-Show the result, hide the recipe: public work here shares outcomes and standard methods, not internal pipelines or unpublished data.
