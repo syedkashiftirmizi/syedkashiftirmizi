@@ -1,16 +1,14 @@
-## Hi there 👋
+# Syed Kashif Shah
 
-<!--
-**syedkashiftirmizi/syedkashiftirmizi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Library & Information Science | Computational Information Science | AI-Enabled Digital Archives | Urdu/Nastaliq OCR | Metadata & Information Retrieval
 
-Here are some ideas to get you started:
+I build searchable, trustworthy and scientifically evaluated information systems connecting traditional library science with modern computational technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current work: National Assembly Debates digital archive prototype, QalamOCR Urdu Nastaliq OCR research, and Koha library automation implementation.
+
+ORCID: https://orcid.org/0009-0003-1416-7143
+LinkedIn: https://www.linkedin.com/in/syed-kashif-tirmazi/
+
+Research interests: metadata engineering, authority control, information retrieval, digital preservation, multilingual document processing.
+
+Show the result, hide the recipe: public work here shares outcomes and standard methods, not internal pipelines or unpublished data.
